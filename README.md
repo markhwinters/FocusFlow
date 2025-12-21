@@ -184,8 +184,5 @@ Those who believe that **clarity comes from calm**.
 
 ## ⚖️ License
 
-Commercial use requires a paid license.
-
-👉 **[Get a Commercial License](https://nulimitz.gumroad.com/l/yjukcz)**
-
-For more details about the license, please refer to the [FOCUSFLOW-LICENSE.md](./FOCUSFLOW-LICENSE.md).
+This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE) file for more details.
+For more detailed information regarding permissions and restrictions, please refer to the [FOCUSFLOW-LICENSE.md](./FOCUSFLOW-LICENSE.md) file included in this repository.
