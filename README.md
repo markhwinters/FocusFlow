@@ -182,7 +182,10 @@ Those who believe that **clarity comes from calm**.
 
 ---
 
-## 📄 **License**
+## ⚖️ Licensing & Commercial Use
 
-MIT © 2025 FocusFlow Labs
-All assets and sounds are free for personal and commercial use.
+Commercial use of FocusFlow requires a paid license.
+
+👉 **[Get a Commercial License](YOUR_GUMROAD_LINK_HERE)**
+
+For more detailed information regarding permissions and restrictions, please refer to the [FOCUSFLOW-LICENSE.md](./FOCUSFLOW-LICENSE.md) file included in this repository.
