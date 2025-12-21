@@ -182,10 +182,10 @@ Those who believe that **clarity comes from calm**.
 
 ---
 
-## ⚖️ Licensing & Commercial Use
+## ⚖️ License
 
-Commercial use of FocusFlow requires a paid license.
+Commercial use requires a paid license.
 
-👉 **[Get a Commercial License](YOUR_GUMROAD_LINK_HERE)**
+👉 **[Get a Commercial License](https://nulimitz.gumroad.com/l/yjukcz)**
 
-For more detailed information regarding permissions and restrictions, please refer to the [FOCUSFLOW-LICENSE.md](./FOCUSFLOW-LICENSE.md) file included in this repository.
+For more details about the license, please refer to the [FOCUSFLOW-LICENSE.md](./FOCUSFLOW-LICENSE.md).
